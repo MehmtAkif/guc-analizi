@@ -1,0 +1,25 @@
+{"id": "pub:t2-indep/a-priori", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.5, "alpha": 0.05, "power": 0.95, "ratio": 1}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t2-indep/post-hoc", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 1, "d": 0.5, "alpha": 0.05, "n1": 88, "n2": 88}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t2-indep/compromise", "input": {"test": "t2-indep", "mode": "compromise", "tails": 1, "d": 0.5, "beta_alpha_ratio": 1, "n1": 88, "n2": 88}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t2-indep/criterion", "input": {"test": "t2-indep", "mode": "criterion", "tails": 1, "d": 0.5, "power": 0.95, "n1": 88, "n2": 88}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t2-indep/sensitivity", "input": {"test": "t2-indep", "mode": "sensitivity", "tails": 1, "alpha": 0.05, "power": 0.95, "n1": 88, "n2": 88}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t-paired/a-priori", "input": {"test": "t-paired", "mode": "a-priori", "tails": 1, "dz": 0.5, "alpha": 0.05, "power": 0.95}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t-paired/post-hoc", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 1, "dz": 0.5, "alpha": 0.05, "n_total": 45}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t-paired/compromise", "input": {"test": "t-paired", "mode": "compromise", "tails": 1, "dz": 0.5, "beta_alpha_ratio": 1, "n_total": 45}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t-paired/criterion", "input": {"test": "t-paired", "mode": "criterion", "tails": 1, "dz": 0.5, "power": 0.95, "n_total": 45}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:t-paired/sensitivity", "input": {"test": "t-paired", "mode": "sensitivity", "tails": 1, "alpha": 0.05, "power": 0.95, "n_total": 45}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:anova-oneway/a-priori", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.95, "groups": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:anova-oneway/post-hoc", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 100, "groups": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:anova-oneway/compromise", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 1, "n_total": 100, "groups": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:anova-oneway/criterion", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.95, "n_total": 100, "groups": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:anova-oneway/sensitivity", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.95, "n_total": 100, "groups": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:chi2-contingency/a-priori", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.95, "df": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:chi2-contingency/post-hoc", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 0.3, "alpha": 0.05, "n_total": 100, "df": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:chi2-contingency/compromise", "input": {"test": "chi2-contingency", "mode": "compromise", "w": 0.3, "beta_alpha_ratio": 1, "n_total": 100, "df": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:chi2-contingency/criterion", "input": {"test": "chi2-contingency", "mode": "criterion", "w": 0.3, "power": 0.95, "n_total": 100, "df": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:chi2-contingency/sensitivity", "input": {"test": "chi2-contingency", "mode": "sensitivity", "alpha": 0.05, "power": 0.95, "n_total": 100, "df": 5}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:multireg-r2/a-priori", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.15, "alpha": 0.05, "power": 0.95, "predictors": 2}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:multireg-r2/post-hoc", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0.15, "alpha": 0.05, "n_total": 100, "predictors": 2}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:multireg-r2/compromise", "input": {"test": "multireg-r2", "mode": "compromise", "f2": 0.15, "beta_alpha_ratio": 1, "n_total": 100, "predictors": 2}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:multireg-r2/criterion", "input": {"test": "multireg-r2", "mode": "criterion", "f2": 0.15, "power": 0.95, "n_total": 100, "predictors": 2}, "note": "CONTRACT.md Bolum 9 acik vektor"}
+{"id": "pub:multireg-r2/sensitivity", "input": {"test": "multireg-r2", "mode": "sensitivity", "alpha": 0.05, "power": 0.95, "n_total": 100, "predictors": 2}, "note": "CONTRACT.md Bolum 9 acik vektor"}

@@ -1,0 +1,15 @@
+# gizli anahtar
+.env
+# G*Power ikili dosyalari repoya KONMAZ (etik kural 2)
+*.exe
+GPowerWin*.zip
+GPower_3.1.9.7*/
+# ortam
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+node_modules/
+# Ogretmenin gizli gist sozlesmesi: yerel kopya, repoya konmaz (README linkler)
+docs/CONTRACT.md

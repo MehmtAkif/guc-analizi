@@ -1,0 +1,9 @@
+{"id": "ajan/S01", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S02", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.9, "ratio": 1}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S03", "input": {"test": "t-paired", "mode": "a-priori", "tails": 1, "dz": 0.4, "alpha": 0.05, "power": 0.95}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S04", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.3, "alpha": 0.05, "n_total": 80, "groups": 4}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S05", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.8, "df": 2}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S06", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.15, "alpha": 0.05, "power": 0.8, "predictors": 5}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S07", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 2}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S08", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "ajan degerlendirme sorusu beklenen degeri"}
+{"id": "ajan/S09", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 90, "groups": 3}, "note": "ajan degerlendirme sorusu beklenen degeri"}

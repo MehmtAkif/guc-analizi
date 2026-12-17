@@ -1,0 +1,58 @@
+{"id": "t2-indep/a-priori/0", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.95, "ratio": 1}, "note": ""}
+{"id": "t2-indep/a-priori/1", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 1}, "note": ""}
+{"id": "t2-indep/a-priori/2", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 2}, "note": ""}
+{"id": "t2-indep/a-priori/3", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 2}, "note": ""}
+{"id": "t2-indep/a-priori/4", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 0.5}, "note": ""}
+{"id": "t2-indep/a-priori/5", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.3, "alpha": 0.05, "power": 0.9, "ratio": 3}, "note": ""}
+{"id": "t2-indep/a-priori/6", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.8, "alpha": 0.01, "power": 0.95, "ratio": 1.5}, "note": ""}
+{"id": "t2-indep/a-priori/7", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.2, "alpha": 0.05, "power": 0.8, "ratio": 0.25}, "note": ""}
+{"id": "t2-indep/a-priori/8", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 2.0, "alpha": 0.05, "power": 0.95, "ratio": 1}, "note": ""}
+{"id": "t2-indep/a-priori/9", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 5.0, "alpha": 0.05, "power": 0.95, "ratio": 1}, "note": ""}
+{"id": "t2-indep/a-priori/10", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 0.33}, "note": ""}
+{"id": "t2-indep/a-priori/11", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.5, "alpha": 0.05, "power": 0.95, "ratio": 10}, "note": ""}
+{"id": "t2-indep/a-priori/12", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 1.0, "alpha": 0.05, "power": 0.8, "ratio": 7}, "note": ""}
+{"id": "t2-indep/a-priori/13", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 1.37}, "note": ""}
+{"id": "t2-indep/a-priori/14", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 10.0, "alpha": 0.05, "power": 0.8, "ratio": 1}, "note": ""}
+{"id": "t2-indep/a-priori/15", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.5, "alpha": 0.05, "power": 0.05, "ratio": 1}, "note": ""}
+{"id": "t2-indep/post-hoc/16", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 0.5, "alpha": 0.05, "n1": 50, "n2": 50}, "note": ""}
+{"id": "t2-indep/post-hoc/17", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 0.5, "alpha": 0.05, "n1": 30, "n2": 60}, "note": ""}
+{"id": "t2-indep/post-hoc/18", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 1, "d": 0.3, "alpha": 0.01, "n1": 100, "n2": 80}, "note": ""}
+{"id": "t2-indep/post-hoc/19", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 0.5, "alpha": 0.05, "n1": 2, "n2": 2}, "note": ""}
+{"id": "t2-indep/post-hoc/20", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": -0.5, "alpha": 0.05, "n1": 50, "n2": 50}, "note": ""}
+{"id": "t2-indep/post-hoc/21", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 0.5, "alpha": 0.05, "n1": 1, "n2": 5}, "note": ""}
+{"id": "t2-indep/compromise/22", "input": {"test": "t2-indep", "mode": "compromise", "tails": 2, "d": 0.5, "beta_alpha_ratio": 4, "n1": 40, "n2": 60}, "note": ""}
+{"id": "t2-indep/criterion/23", "input": {"test": "t2-indep", "mode": "criterion", "tails": 2, "d": 0.5, "power": 0.8, "n1": 40, "n2": 60}, "note": ""}
+{"id": "t2-indep/sensitivity/24", "input": {"test": "t2-indep", "mode": "sensitivity", "tails": 2, "alpha": 0.05, "power": 0.8, "n1": 40, "n2": 60}, "note": ""}
+{"id": "t-paired/a-priori/25", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 0.5, "alpha": 0.05, "power": 0.95}, "note": ""}
+{"id": "t-paired/a-priori/26", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 0.5, "alpha": 0.05, "power": 0.8}, "note": ""}
+{"id": "t-paired/a-priori/27", "input": {"test": "t-paired", "mode": "a-priori", "tails": 1, "dz": 0.2, "alpha": 0.05, "power": 0.8}, "note": ""}
+{"id": "t-paired/a-priori/28", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 1.5, "alpha": 0.05, "power": 0.95}, "note": ""}
+{"id": "t-paired/a-priori/29", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 5.0, "alpha": 0.05, "power": 0.95}, "note": ""}
+{"id": "t-paired/a-priori/30", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 0.1, "alpha": 0.01, "power": 0.9}, "note": ""}
+{"id": "t-paired/post-hoc/31", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 2, "dz": 0.5, "alpha": 0.05, "n_total": 30}, "note": ""}
+{"id": "t-paired/post-hoc/32", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 1, "dz": 0.4, "alpha": 0.05, "n_total": 2}, "note": ""}
+{"id": "t-paired/post-hoc/33", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 2, "dz": 0.5, "alpha": 0.05, "n_total": 1}, "note": ""}
+{"id": "t-paired/compromise/34", "input": {"test": "t-paired", "mode": "compromise", "tails": 2, "dz": 0.5, "beta_alpha_ratio": 2, "n_total": 30}, "note": ""}
+{"id": "t-paired/criterion/35", "input": {"test": "t-paired", "mode": "criterion", "tails": 2, "dz": 0.5, "power": 0.8, "n_total": 30}, "note": ""}
+{"id": "t-paired/sensitivity/36", "input": {"test": "t-paired", "mode": "sensitivity", "tails": 2, "alpha": 0.05, "power": 0.8, "n_total": 30}, "note": ""}
+{"id": "chi2-contingency/a-priori/37", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.8, "df": 1}, "note": ""}
+{"id": "chi2-contingency/a-priori/38", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.1, "alpha": 0.05, "power": 0.8, "df": 4}, "note": ""}
+{"id": "chi2-contingency/a-priori/39", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.5, "alpha": 0.01, "power": 0.95, "df": 2}, "note": ""}
+{"id": "chi2-contingency/a-priori/40", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 2.0, "alpha": 0.05, "power": 0.95, "df": 3}, "note": ""}
+{"id": "chi2-contingency/a-priori/41", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.8, "df": 20}, "note": ""}
+{"id": "chi2-contingency/a-priori/42", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.05, "alpha": 0.05, "power": 0.9, "df": 1}, "note": ""}
+{"id": "chi2-contingency/post-hoc/43", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 0.3, "alpha": 0.05, "n_total": 50, "df": 2}, "note": ""}
+{"id": "chi2-contingency/post-hoc/44", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 0.3, "alpha": 0.05, "n_total": 1, "df": 1}, "note": ""}
+{"id": "chi2-contingency/compromise/45", "input": {"test": "chi2-contingency", "mode": "compromise", "w": 0.3, "beta_alpha_ratio": 2, "n_total": 80, "df": 3}, "note": ""}
+{"id": "chi2-contingency/criterion/46", "input": {"test": "chi2-contingency", "mode": "criterion", "w": 0.3, "power": 0.8, "n_total": 80, "df": 3}, "note": ""}
+{"id": "chi2-contingency/sensitivity/47", "input": {"test": "chi2-contingency", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 80, "df": 3}, "note": ""}
+{"id": "multireg-r2/a-priori/48", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.15, "alpha": 0.05, "power": 0.8, "predictors": 5}, "note": ""}
+{"id": "multireg-r2/a-priori/49", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.02, "alpha": 0.05, "power": 0.8, "predictors": 3}, "note": ""}
+{"id": "multireg-r2/a-priori/50", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.35, "alpha": 0.01, "power": 0.9, "predictors": 10}, "note": ""}
+{"id": "multireg-r2/a-priori/51", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 1.0, "alpha": 0.05, "power": 0.95, "predictors": 1}, "note": ""}
+{"id": "multireg-r2/a-priori/52", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.15, "alpha": 0.05, "power": 0.8, "predictors": 30}, "note": ""}
+{"id": "multireg-r2/post-hoc/53", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0.15, "alpha": 0.05, "n_total": 50, "predictors": 5}, "note": ""}
+{"id": "multireg-r2/post-hoc/54", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0.15, "alpha": 0.05, "n_total": 6, "predictors": 5}, "note": ""}
+{"id": "multireg-r2/compromise/55", "input": {"test": "multireg-r2", "mode": "compromise", "f2": 0.15, "beta_alpha_ratio": 2, "n_total": 60, "predictors": 4}, "note": ""}
+{"id": "multireg-r2/criterion/56", "input": {"test": "multireg-r2", "mode": "criterion", "f2": 0.15, "power": 0.8, "n_total": 60, "predictors": 4}, "note": ""}
+{"id": "multireg-r2/sensitivity/57", "input": {"test": "multireg-r2", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 60, "predictors": 4}, "note": ""}

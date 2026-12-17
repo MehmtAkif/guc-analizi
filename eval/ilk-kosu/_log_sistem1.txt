@@ -1,0 +1,34 @@
+S01 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5223 2031 30.7
+S01 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5178 1646 24.09
+S02 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5281 2320 28.66
+S02 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5230 2596 30.78
+S03 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5185 1248 19.24
+S03 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5170 1681 22.96
+S04 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5206 2538 29.78
+S04 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5149 2706 32.87
+S05 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5228 1917 23.96
+S05 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5207 1619 21.64
+S06 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5282 2192 27.16
+S06 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5225 1171 18.7
+S07 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5267 2372 30.38
+S07 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5249 1934 25.38
+S08 tr {"aile": true, "mod": true, "param": true, "sonuc": true, "varsayim": true} 5127 1954 27.52
+S08 en {"aile": true, "mod": true, "param": true, "sonuc": true, "varsayim": true} 5112 1978 26.11
+S09 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 5183 2170 27.83
+S09 en {"aile": true, "mod": true, "param": true, "sonuc": true} 5141 2266 29.3
+S10 tr {"aile": true, "mod": true, "param": true, "sonuc": true} 344 675 7.27
+S10 en {"aile": true, "mod": true, "param": true, "sonuc": true} 338 1104 11.47
+# Ajan değerlendirmesi — qwen/qwen3.7-flash + Sistem 1 kapısı
+
+Üretim: 2026-12-17 23:39 · `python eval/degerlendir.py --sistem1 --etiket sistem1` · sorular: `eval/sorular.jsonl` (10 kurgusal senaryo, TR + EN) · doğru değerler: G*Power 3.1.9.7 kâhini (`ajan/Sxx`).
+
+| Ölçüt | TR | EN | Toplam |
+|---|---|---|---|
+| doğru test ailesi | 10/10 | 10/10 | 20/20 |
+| doğru analiz modu | 10/10 | 10/10 | 20/20 |
+| doğru parametreler | 10/10 | 10/10 | 20/20 |
+| sonuç G*Power ile aynı | 10/10 | 10/10 | 20/20 |
+| S08: varsayılan etki açıkça yazıldı | 1/1 | 1/1 | 2/2 |
+| ortalama token (girdi + çıktı) / soru | 6674 | 6570 | 6622 |
+| ortalama süre / soru (s) | 25.2 | 24.3 | 24.8 |
+

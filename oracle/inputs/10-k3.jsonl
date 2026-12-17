@@ -1,0 +1,93 @@
+{"id": "anova-oneway/a-priori/0", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/1", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 4}, "note": ""}
+{"id": "anova-oneway/a-priori/2", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.9, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/3", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.1, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/4", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.4, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/5", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.01, "power": 0.8, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/6", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/7", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.95, "groups": 7}, "note": ""}
+{"id": "anova-oneway/a-priori/8", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.95, "groups": 10}, "note": ""}
+{"id": "anova-oneway/a-priori/9", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.4, "alpha": 0.01, "power": 0.99, "groups": 6}, "note": ""}
+{"id": "anova-oneway/a-priori/10", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.1, "alpha": 0.001, "power": 0.95, "groups": 4}, "note": ""}
+{"id": "anova-oneway/a-priori/11", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.33, "alpha": 0.05, "power": 0.85, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/12", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.18, "alpha": 0.05, "power": 0.8, "groups": 5}, "note": ""}
+{"id": "anova-oneway/a-priori/13", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.5, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/14", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.75, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/15", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 1.0, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/16", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 1.5, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/17", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 2.0, "alpha": 0.05, "power": 0.95, "groups": 4}, "note": ""}
+{"id": "anova-oneway/a-priori/18", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 5.0, "alpha": 0.05, "power": 0.95, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/19", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 10.0, "alpha": 0.05, "power": 0.95, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/20", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.01, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/21", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.02, "alpha": 0.05, "power": 0.95, "groups": 5}, "note": ""}
+{"id": "anova-oneway/a-priori/22", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.05, "alpha": 0.01, "power": 0.9, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/23", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.5, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/24", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.06, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/25", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.05, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/26", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.04, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/27", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.2, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/28", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.5, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/29", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.999, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/30", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 1e-06, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/31", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.3, "alpha": 0.05, "power": 0.8, "groups": 11}, "note": ""}
+{"id": "anova-oneway/a-priori/32", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.3, "alpha": 0.05, "power": 0.8, "groups": 20}, "note": ""}
+{"id": "anova-oneway/a-priori/33", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.8, "alpha": 0.05, "power": 0.8, "groups": 20}, "note": ""}
+{"id": "anova-oneway/a-priori/34", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 3.0, "alpha": 0.05, "power": 0.99, "groups": 10}, "note": ""}
+{"id": "anova-oneway/a-priori/35", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.2, "alpha": 0.05, "power": 0.8, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/36", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.6, "alpha": 0.05, "power": 0.9, "groups": 2}, "note": ""}
+{"id": "anova-oneway/a-priori/37", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.123456, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/38", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.0499, "power": 0.8, "groups": 3}, "note": ""}
+{"id": "anova-oneway/a-priori/39", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.80001, "groups": 3}, "note": ""}
+{"id": "anova-oneway/post-hoc/40", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 100, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/41", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 101, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/42", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 99, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/43", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 6, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/44", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 5, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/45", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 4, "groups": 5}, "note": ""}
+{"id": "anova-oneway/post-hoc/46", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 3, "groups": 2}, "note": ""}
+{"id": "anova-oneway/post-hoc/47", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 2, "groups": 2}, "note": ""}
+{"id": "anova-oneway/post-hoc/48", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.1, "alpha": 0.05, "n_total": 1000, "groups": 3}, "note": ""}
+{"id": "anova-oneway/post-hoc/49", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.4, "alpha": 0.01, "n_total": 30, "groups": 3}, "note": ""}
+{"id": "anova-oneway/post-hoc/50", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 1000000, "groups": 3}, "note": ""}
+{"id": "anova-oneway/post-hoc/51", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 2.0, "alpha": 0.05, "n_total": 12, "groups": 4}, "note": ""}
+{"id": "anova-oneway/post-hoc/52", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 7, "groups": 3}, "note": ""}
+{"id": "anova-oneway/post-hoc/53", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 40, "groups": 2}, "note": ""}
+{"id": "anova-oneway/post-hoc/54", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.01, "alpha": 0.05, "n_total": 500, "groups": 4}, "note": ""}
+{"id": "anova-oneway/post-hoc/55", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.5, "n_total": 50, "groups": 3}, "note": ""}
+{"id": "anova-oneway/compromise/56", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 1, "n_total": 100, "groups": 5}, "note": ""}
+{"id": "anova-oneway/compromise/57", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 2, "n_total": 100, "groups": 5}, "note": ""}
+{"id": "anova-oneway/compromise/58", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 0.5, "n_total": 60, "groups": 3}, "note": ""}
+{"id": "anova-oneway/compromise/59", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.1, "beta_alpha_ratio": 4, "n_total": 200, "groups": 3}, "note": ""}
+{"id": "anova-oneway/compromise/60", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.4, "beta_alpha_ratio": 1, "n_total": 30, "groups": 2}, "note": ""}
+{"id": "anova-oneway/compromise/61", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 1, "n_total": 6, "groups": 5}, "note": ""}
+{"id": "anova-oneway/criterion/62", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.95, "n_total": 100, "groups": 5}, "note": ""}
+{"id": "anova-oneway/criterion/63", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.8, "n_total": 60, "groups": 3}, "note": ""}
+{"id": "anova-oneway/criterion/64", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.4, "power": 0.9, "n_total": 45, "groups": 3}, "note": ""}
+{"id": "anova-oneway/criterion/65", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.1, "power": 0.8, "n_total": 1000, "groups": 4}, "note": ""}
+{"id": "anova-oneway/criterion/66", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.8, "n_total": 10, "groups": 2}, "note": ""}
+{"id": "anova-oneway/criterion/67", "input": {"test": "anova-oneway", "mode": "criterion", "f": 1.0, "power": 0.99, "n_total": 20, "groups": 4}, "note": ""}
+{"id": "anova-oneway/sensitivity/68", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.95, "n_total": 100, "groups": 5}, "note": ""}
+{"id": "anova-oneway/sensitivity/69", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 60, "groups": 3}, "note": ""}
+{"id": "anova-oneway/sensitivity/70", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.01, "power": 0.9, "n_total": 30, "groups": 2}, "note": ""}
+{"id": "anova-oneway/sensitivity/71", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 1000, "groups": 4}, "note": ""}
+{"id": "anova-oneway/sensitivity/72", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 7, "groups": 3}, "note": ""}
+{"id": "anova-oneway/sensitivity/73", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.05, "n_total": 60, "groups": 3}, "note": ""}
+{"id": "anova-oneway/sensitivity/74", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 6, "groups": 5}, "note": ""}
+{"id": "anova-oneway/a-priori/75", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "f=0"}
+{"id": "anova-oneway/a-priori/76", "input": {"test": "anova-oneway", "mode": "a-priori", "f": -0.25, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "negatif f"}
+{"id": "anova-oneway/a-priori/77", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0, "power": 0.8, "groups": 3}, "note": "alpha=0"}
+{"id": "anova-oneway/a-priori/78", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 1, "power": 0.8, "groups": 3}, "note": "alpha=1"}
+{"id": "anova-oneway/a-priori/79", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 1, "groups": 3}, "note": "power=1"}
+{"id": "anova-oneway/a-priori/80", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0, "groups": 3}, "note": "power=0"}
+{"id": "anova-oneway/a-priori/81", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 1}, "note": "groups=1"}
+{"id": "anova-oneway/a-priori/82", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 0}, "note": "groups=0"}
+{"id": "anova-oneway/a-priori/83", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 2.5}, "note": "groups ondalik"}
+{"id": "anova-oneway/a-priori/84", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 1000}, "note": "cok grup"}
+{"id": "anova-oneway/a-priori/85", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.0001, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "cok kucuk f"}
+{"id": "anova-oneway/a-priori/86", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": "abc"}, "note": "sayi degil"}
+{"id": "anova-oneway/post-hoc/87", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 3, "groups": 5}, "note": "N<k"}
+{"id": "anova-oneway/post-hoc/88", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 100.5, "groups": 5}, "note": "N ondalik"}
+{"id": "anova-oneway/post-hoc/89", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0, "alpha": 0.05, "n_total": 100, "groups": 5}, "note": "post-hoc f=0"}
+{"id": "anova-oneway/compromise/90", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 0, "n_total": 100, "groups": 5}, "note": "q=0"}
+{"id": "anova-oneway/criterion/91", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.999999, "n_total": 10, "groups": 5}, "note": "criterion uc"}
+{"id": "anova-oneway/sensitivity/92", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.04, "n_total": 60, "groups": 3}, "note": "power<alpha"}

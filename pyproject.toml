@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpower-clone"
+version = "1.0.0"
+description = "G*Power 3.1.9.7 davranisini hedefleyen guc analizi motoru (YZM301 temiz oda yeniden yazimi): CLI, MCP sunucusu ve AI ajani"
+requires-python = ">=3.12"
+dependencies = [
+    "scipy",
+    "mcp",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "statsmodels"]
+demo = ["pillow"]
+
+[project.scripts]
+gpower-clone = "gpower_clone.cli:main"
+gpower-clone-mcp = "gpower_clone.mcp_server:main"
+gpower-clone-ajan = "gpower_clone.agent:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit"]

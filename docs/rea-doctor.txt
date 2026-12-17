@@ -1,0 +1,298 @@
+healthy: true
+environment_healthy: false
+scope:
+  mode: explicit
+  clients[1]: claude_code
+  providers[1]: ghidra
+  skill: true
+  target: null
+scope_checks[14]:
+  - name: node
+    ok: true
+    classification: healthy
+    detail: 24.24.0
+    details:
+      runtime: node
+      version: 24.24.0
+  - name: ghidra
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC"
+  - name: ghidra-platform
+    ok: true
+    classification: healthy
+    detail: win32
+  - name: ghidra-architecture
+    ok: true
+    classification: healthy
+    detail: x64
+  - name: ghidra-installation
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\application.properties"
+  - name: ghidra-version
+    ok: true
+    classification: healthy
+    detail: "12.2"
+  - name: ghidra-headless
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\support\\analyzeHeadless.bat"
+  - name: ghidra-native_decompiler
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Decompiler\\os\\win_x86_64\\decompile.exe reports pe x86_64, which matches win32/x64"
+  - name: ghidra-java
+    ok: true
+    classification: healthy
+    detail: "25.0.5.1; 64-bit; JDK; %USERPROFILE%\\tools\\jdk-25.0.5.1+2; accepted a 64-bit full JDK 25 or newer"
+  - name: ghidra-native_authority
+    ok: true
+    classification: healthy
+    detail: "Verified Windows native Job Object, private DACL, and reparse-safe handle controls; local NTFS/ReFS only."
+  - name: ghidra-temp_directory
+    ok: true
+    classification: healthy
+    detail: "REA created and deleted a file under the Ghidra session root %USERPROFILE%\\AppData\\Local\\Temp, where session runtimes are created. This does not test writes by Ghidra's child JVM."
+  - name: "registration:claude_code"
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\.claude.json"
+  - name: "registration_environment:claude_code"
+    ok: true
+    classification: unknown
+    detail: "Provider checks used this terminal's environment; what the server claude_code starts receives is unknown. It records other values for GHIDRA_INSTALL_DIR, JAVA_HOME."
+    details:
+      effective_environment: unknown
+      providers[1]: ghidra
+    remediation: "Preview rea setup --client claude_code --skill=false --dry-run from this terminal, apply it to record these settings and restart the client, or read binary_session result.tool_availability in the client."
+  - name: "skill:identity"
+    ok: true
+    classification: healthy
+    detail: Installed REA skill identity is aligned.
+informational_checks[7]:
+  - name: host
+    ok: true
+    classification: healthy
+    detail: win32 x64
+  - name: hopper
+    ok: false
+    classification: unsupported_host
+    detail: win32
+    remediation: "Hopper does not run on Windows, so setup cannot install it. For native analysis, set GHIDRA_INSTALL_DIR to your Ghidra folder or set up IDA, then run rea doctor again."
+  - name: ida-registration
+    ok: false
+    classification: missing_analysis_engine
+    detail: IDA MCP registration is not configured.
+    remediation: IDA is Hex-Rays' reverse-engineering tool that turns compiled programs into readable code; setting it up installs IDA and its MCP server. Explain this to the person and ask before installing it. Set REA_IDA_MCP_CONFIG to your upstream IDA MCP registration JSON; see docs/providers/ida-provider.md.
+  - name: jadx
+    ok: false
+    classification: missing_analysis_engine
+    detail: REA_JADX_MCP_JAR is not set.
+    remediation: "JADX is an open-source tool that turns Android apps back into readable Java code; setting it up downloads its jadx-headless-mcp JAR and needs a full Java JDK. Explain this to the person and ask before installing it. Download the jadx-headless-mcp 0.8.0 release JAR from https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.8.0/jadx-headless-mcp-0.8.0-all.jar, verify SHA-256 4b9a01c23845c123c217840182d2b5f2c26a7ca20dec3d08810b310fc80a2372, and set REA_JADX_MCP_JAR to its absolute path. REA does not download or install it."
+  - name: kuna-installation
+    ok: false
+    classification: unsupported_host
+    detail: "Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified."
+    remediation: "Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified."
+    details:
+      configured: true
+  - name: "registration:claude_desktop"
+    ok: false
+    classification: config_drift
+    detail: "%USERPROFILE%\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\claude_desktop_config.json"
+    remediation: "Quit Claude Desktop fully, run rea setup to refresh this registration, then start Claude Desktop again. A running Claude Desktop can rewrite its configuration from memory and drop the registration."
+  - name: "registration:copilot_cli"
+    ok: false
+    classification: config_drift
+    detail: "%USERPROFILE%\\.copilot\\mcp-config.json"
+    remediation: "Run rea setup to refresh this registration, then restart the client."
+providerInspections[4]:
+  - id: ghidra
+    configured: true
+    available: true
+    providerVersion: "12.2"
+    registrationEnvironment:
+      GHIDRA_INSTALL_DIR: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC"
+      JAVA_HOME: "%USERPROFILE%\\tools\\jdk-25.0.5.1+2"
+    checks[10]{name,detail,ok,code,remediation,classification}:
+      configuration,"%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC",true,null,null,healthy
+      platform,win32,true,null,null,healthy
+      architecture,x64,true,null,null,healthy
+      installation,"%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\application.properties",true,null,null,healthy
+      version,"12.2",true,null,null,healthy
+      headless,"%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\support\\analyzeHeadless.bat",true,null,null,healthy
+      native_decompiler,"%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Decompiler\\os\\win_x86_64\\decompile.exe reports pe x86_64, which matches win32/x64",true,null,null,healthy
+      java,"25.0.5.1; 64-bit; JDK; %USERPROFILE%\\tools\\jdk-25.0.5.1+2; accepted a 64-bit full JDK 25 or newer",true,null,null,healthy
+      native_authority,"Verified Windows native Job Object, private DACL, and reparse-safe handle controls; local NTFS/ReFS only.",true,null,null,healthy
+      temp_directory,"REA created and deleted a file under the Ghidra session root %USERPROFILE%\\AppData\\Local\\Temp, where session runtimes are created. This does not test writes by Ghidra's child JVM.",true,null,null,healthy
+    providerSettings[2:]{value,source}:
+      GHIDRA_INSTALL_DIR: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC",env
+      JAVA_HOME: "%USERPROFILE%\\tools\\jdk-25.0.5.1+2",env
+  - id: ida
+    configured: false
+    available: false
+    providerVersion: null
+    registrationEnvironment:
+    checks[1]{name,ok,code,detail,remediation,classification}:
+      registration,false,not_configured,IDA MCP registration is not configured.,IDA is Hex-Rays' reverse-engineering tool that turns compiled programs into readable code; setting it up installs IDA and its MCP server. Explain this to the person and ask before installing it. Set REA_IDA_MCP_CONFIG to your upstream IDA MCP registration JSON; see docs/providers/ida-provider.md.,missing_analysis_engine
+  - id: jadx
+    configured: false
+    available: false
+    providerVersion: null
+    registrationEnvironment:
+    checks[1]{name,ok,code,detail,remediation,classification}:
+      configuration,false,not_configured,REA_JADX_MCP_JAR is not set.,"JADX is an open-source tool that turns Android apps back into readable Java code; setting it up downloads its jadx-headless-mcp JAR and needs a full Java JDK. Explain this to the person and ask before installing it. Download the jadx-headless-mcp 0.8.0 release JAR from https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.8.0/jadx-headless-mcp-0.8.0-all.jar, verify SHA-256 4b9a01c23845c123c217840182d2b5f2c26a7ca20dec3d08810b310fc80a2372, and set REA_JADX_MCP_JAR to its absolute path. REA does not download or install it.",missing_analysis_engine
+    providerSettings:
+      JAVA_HOME:
+        value: "%USERPROFILE%\\tools\\jdk-25.0.5.1+2"
+        source: env
+  - id: kuna
+    configured: false
+    available: false
+    providerVersion: null
+    registrationEnvironment:
+    checks[1]{name,ok,code,detail,remediation,classification,details{configured}}:
+      installation,false,unsupported_host,"Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified.","Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified.",unsupported_host,true
+checks[19]:
+  - name: node
+    ok: true
+    classification: healthy
+    detail: 24.24.0
+    details:
+      runtime: node
+      version: 24.24.0
+  - name: host
+    ok: true
+    classification: healthy
+    detail: win32 x64
+  - name: hopper
+    ok: false
+    classification: unsupported_host
+    detail: win32
+    remediation: "Hopper does not run on Windows, so setup cannot install it. For native analysis, set GHIDRA_INSTALL_DIR to your Ghidra folder or set up IDA, then run rea doctor again."
+  - name: ghidra
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC"
+  - name: ghidra-platform
+    ok: true
+    classification: healthy
+    detail: win32
+  - name: ghidra-architecture
+    ok: true
+    classification: healthy
+    detail: x64
+  - name: ghidra-installation
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\application.properties"
+  - name: ghidra-version
+    ok: true
+    classification: healthy
+    detail: "12.2"
+  - name: ghidra-headless
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\support\\analyzeHeadless.bat"
+  - name: ghidra-native_decompiler
+    ok: true
+    classification: healthy
+    detail: "%USERPROFILE%\\tools\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Decompiler\\os\\win_x86_64\\decompile.exe reports pe x86_64, which matches win32/x64"
+  - name: ghidra-java
+    ok: true
+    classification: healthy
+    detail: "25.0.5.1; 64-bit; JDK; %USERPROFILE%\\tools\\jdk-25.0.5.1+2; accepted a 64-bit full JDK 25 or newer"
+  - name: ghidra-native_authority
+    ok: true
+    classification: healthy
+    detail: "Verified Windows native Job Object, private DACL, and reparse-safe handle controls; local NTFS/ReFS only."
+  - name: ghidra-temp_directory
+    ok: true
+    classification: healthy
+    detail: "REA created and deleted a file under the Ghidra session root %USERPROFILE%\\AppData\\Local\\Temp, where session runtimes are created. This does not test writes by Ghidra's child JVM."
+  - name: ida-registration
+    ok: false
+    classification: missing_analysis_engine
+    detail: IDA MCP registration is not configured.
+    remediation: IDA is Hex-Rays' reverse-engineering tool that turns compiled programs into readable code; setting it up installs IDA and its MCP server. Explain this to the person and ask before installing it. Set REA_IDA_MCP_CONFIG to your upstream IDA MCP registration JSON; see docs/providers/ida-provider.md.
+  - name: jadx
+    ok: false
+    classification: missing_analysis_engine
+    detail: REA_JADX_MCP_JAR is not set.
+    remediation: "JADX is an open-source tool that turns Android apps back into readable Java code; setting it up downloads its jadx-headless-mcp JAR and needs a full Java JDK. Explain this to the person and ask before installing it. Download the jadx-headless-mcp 0.8.0 release JAR from https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.8.0/jadx-headless-mcp-0.8.0-all.jar, verify SHA-256 4b9a01c23845c123c217840182d2b5f2c26a7ca20dec3d08810b310fc80a2372, and set REA_JADX_MCP_JAR to its absolute path. REA does not download or install it."
+  - name: kuna-installation
+    ok: false
+    classification: unsupported_host
+    detail: "Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified."
+    remediation: "Use Linux or macOS for the Kuna provider, or run REA and Kuna inside WSL2 on Windows. Native Windows process-tree ownership for Kuna is not verified."
+    details:
+      configured: true
+  - name: "registration:claude_desktop"
+    ok: false
+    classification: config_drift
+    detail: "%USERPROFILE%\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\claude_desktop_config.json"
+    remediation: "Quit Claude Desktop fully, run rea setup to refresh this registration, then start Claude Desktop again. A running Claude Desktop can rewrite its configuration from memory and drop the registration."
+  - name: "registration:copilot_cli"
+    ok: false
+    classification: config_drift
+    detail: "%USERPROFILE%\\.copilot\\mcp-config.json"
+    remediation: "Run rea setup to refresh this registration, then restart the client."
+  - name: "registration_environment:claude_code"
+    ok: true
+    classification: unknown
+    detail: "Provider checks used this terminal's environment; what the server claude_code starts receives is unknown. It records other values for GHIDRA_INSTALL_DIR, JAVA_HOME."
+    details:
+      effective_environment: unknown
+      providers[1]: ghidra
+    remediation: "Preview rea setup --client claude_code --skill=false --dry-run from this terminal, apply it to record these settings and restart the client, or read binary_session result.tool_availability in the client."
+identity:
+  cli_package_version: 7.2.0
+  expected_skill_version: "64"
+  sdk:
+    server: 2.4.0
+    client_test: 2.4.0
+    core: 2.4.0
+  catalog:
+    counts:
+      cli_commands: 231
+      mcp_tools: 288
+      mcp_prompts: 6
+    digests:
+      tools_sha256: 874ed7bd071851837ced2a47326d4feae70d89a398e7cc1f05a3e6fdab13af45
+      prompts_sha256: 60078bd8ef8bd152b51440e7579fba2059beec18fec5148dd0ec10ef013213fe
+      combined_sha256: a50c4c865b64c20086b3d8fbd7386d051bf2c4946c003bc17ac488365febfc38
+  live_server:
+    state: unknown
+    remediation: "Call binary_session in the active client to inspect the running server identity; a registration whose saved scope omits the session family cannot report it, so include session through rea setup --tool-families and restart first."
+  installations:
+    paths[2]: "%USERPROFILE%\\tools\\node-v24.24.0-win-x64\\rea","%USERPROFILE%\\tools\\node-v24.24.0-win-x64\\rea.cmd"
+    state: single
+  skill:
+    installed_version: "64"
+    installed_tool_count: 288
+    state: aligned
+    remediation: null
+  registrations[3]:
+    - client: claude_code
+      config_path: "%USERPROFILE%\\.claude.json"
+      command[3]: "%USERPROFILE%\\tools\\node-v24.24.0-win-x64\\node.exe","%USERPROFILE%\\tools\\node-v24.24.0-win-x64\\node_modules\\rea-agents\\scripts\\rea.mjs",mcp
+      command_identity: owned
+      provider_settings:
+        unrecorded: []
+        differing[2]: GHIDRA_INSTALL_DIR,JAVA_HOME
+        unresolved: []
+      state: aligned
+      remediation: null
+    - client: claude_desktop
+      config_path: "%USERPROFILE%\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\claude_desktop_config.json"
+      command: []
+      command_identity: unknown
+      state: missing
+      remediation: "Quit Claude Desktop fully, run rea setup to refresh this registration, then start Claude Desktop again. A running Claude Desktop can rewrite its configuration from memory and drop the registration."
+    - client: copilot_cli
+      config_path: "%USERPROFILE%\\.copilot\\mcp-config.json"
+      command: []
+      command_identity: unknown
+      state: missing
+      remediation: "Run rea setup to refresh this registration, then restart the client."

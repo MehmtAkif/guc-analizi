@@ -1,0 +1,56 @@
+{"id": "sinir/anova-oneway/post-hoc/0", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.9999999, "n_total": 30, "groups": 3}, "note": "alpha ust sinir 0.9999999 kabul"}
+{"id": "sinir/anova-oneway/post-hoc/1", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.99999995, "n_total": 30, "groups": 3}, "note": "alpha 0.99999995 red (mesaj 1 der)"}
+{"id": "sinir/anova-oneway/post-hoc/2", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 1e-07, "n_total": 30, "groups": 3}, "note": "alpha alt sinir 1e-7 kabul"}
+{"id": "sinir/anova-oneway/post-hoc/3", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 9.9e-08, "n_total": 30, "groups": 3}, "note": "alpha 9.9e-8 red"}
+{"id": "sinir/anova-oneway/post-hoc/4", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 50, "alpha": 0.05, "n_total": 30, "groups": 3}, "note": "f=50 kabul"}
+{"id": "sinir/anova-oneway/post-hoc/5", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 50.0001, "alpha": 0.05, "n_total": 30, "groups": 3}, "note": "f=50.0001 red"}
+{"id": "sinir/anova-oneway/a-priori/6", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 1e-06, "alpha": 0.05, "power": 0.8, "groups": 2}, "note": "f=1e-6 a priori kabul mu"}
+{"id": "sinir/anova-oneway/a-priori/7", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 9e-07, "alpha": 0.05, "power": 0.8, "groups": 2}, "note": "f=9e-7 a priori red"}
+{"id": "sinir/anova-oneway/a-priori/8", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.9999999, "groups": 3}, "note": "power 0.9999999 kabul"}
+{"id": "sinir/anova-oneway/compromise/9", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 0.01, "n_total": 60, "groups": 3}, "note": "q=0.01 kabul"}
+{"id": "sinir/anova-oneway/compromise/10", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 100, "n_total": 60, "groups": 3}, "note": "q=100 kabul"}
+{"id": "sinir/anova-oneway/compromise/11", "input": {"test": "anova-oneway", "mode": "compromise", "f": 0.25, "beta_alpha_ratio": 100.01, "n_total": 60, "groups": 3}, "note": "q=100.01 red"}
+{"id": "sinir/anova-oneway/a-priori/12", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 2.4}, "note": "groups 2.4 -> 2 mi"}
+{"id": "sinir/anova-oneway/post-hoc/13", "input": {"test": "anova-oneway", "mode": "post-hoc", "f": 0.25, "alpha": 0.05, "n_total": 100.4, "groups": 5}, "note": "N 100.4 -> 100 mu"}
+{"id": "sinir/anova-oneway/sensitivity/14", "input": {"test": "anova-oneway", "mode": "sensitivity", "alpha": 0.05, "power": 0.8, "n_total": 4, "groups": 3}, "note": "N=k+1 uyari"}
+{"id": "sinir/anova-oneway/criterion/15", "input": {"test": "anova-oneway", "mode": "criterion", "f": 0.25, "power": 0.8, "n_total": 61, "groups": 3}, "note": "kriter, N kat degil"}
+{"id": "sinir/anova-oneway/a-priori/16", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.005, "alpha": 0.05, "power": 0.8, "groups": 3}, "note": "f=0.005 cok buyuk N"}
+{"id": "sinir/anova-oneway/a-priori/17", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.001, "alpha": 0.05, "power": 0.9, "groups": 4}, "note": "f=0.001"}
+{"id": "sinir/anova-oneway/a-priori/18", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.25, "alpha": 0.05, "power": 0.8, "groups": 50}, "note": "k=50"}
+{"id": "sinir/anova-oneway/a-priori/19", "input": {"test": "anova-oneway", "mode": "a-priori", "f": 0.5, "alpha": 1e-07, "power": 0.9999999, "groups": 2}, "note": "k=2 alpha cok kucuk"}
+{"id": "sinir/t2-indep/a-priori/20", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 0.01}, "note": "oran 0.01 kabul"}
+{"id": "sinir/t2-indep/a-priori/21", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 100}, "note": "oran 100 kabul"}
+{"id": "sinir/t2-indep/a-priori/22", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 0.0099}, "note": "oran 0.0099 red"}
+{"id": "sinir/t2-indep/a-priori/23", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.5, "alpha": 0.05, "power": 0.8, "ratio": 100.01}, "note": "oran 100.01 red"}
+{"id": "sinir/t2-indep/a-priori/24", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 1e-05, "alpha": 0.05, "power": 0.8, "ratio": 1}, "note": "d=1e-5 red"}
+{"id": "sinir/t2-indep/a-priori/25", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": -0.5, "alpha": 0.05, "power": 0.8, "ratio": 1}, "note": "negatif d a priori"}
+{"id": "sinir/t2-indep/a-priori/26", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": -0.5, "alpha": 0.05, "power": 0.8, "ratio": 2}, "note": "negatif d tek kuyruk"}
+{"id": "sinir/t2-indep/post-hoc/27", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 1, "d": -0.5, "alpha": 0.05, "n1": 50, "n2": 50}, "note": "negatif d tek kuyruk"}
+{"id": "sinir/t2-indep/post-hoc/28", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 20, "alpha": 0.05, "n1": 3, "n2": 3}, "note": "d=20 kabul"}
+{"id": "sinir/t2-indep/post-hoc/29", "input": {"test": "t2-indep", "mode": "post-hoc", "tails": 2, "d": 20.01, "alpha": 0.05, "n1": 3, "n2": 3}, "note": "d=20.01 red"}
+{"id": "sinir/t2-indep/a-priori/30", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 1, "d": 0.35, "alpha": 0.05, "power": 0.9, "ratio": 3}, "note": "oran 3 "}
+{"id": "sinir/t2-indep/a-priori/31", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.4, "alpha": 0.01, "power": 0.85, "ratio": 0.6}, "note": "oran 0.6"}
+{"id": "sinir/t2-indep/a-priori/32", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.6, "alpha": 0.05, "power": 0.9, "ratio": 1.5}, "note": "oran 1.5 cift"}
+{"id": "sinir/t2-indep/a-priori/33", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.25, "alpha": 0.05, "power": 0.8, "ratio": 2.5}, "note": "oran 2.5"}
+{"id": "sinir/t2-indep/a-priori/34", "input": {"test": "t2-indep", "mode": "a-priori", "tails": 2, "d": 0.01, "alpha": 0.05, "power": 0.8, "ratio": 1}, "note": "kucuk d"}
+{"id": "sinir/t2-indep/sensitivity/35", "input": {"test": "t2-indep", "mode": "sensitivity", "tails": 1, "alpha": 0.05, "power": 0.9, "n1": 20, "n2": 35}, "note": "tek kuyruk esitsiz"}
+{"id": "sinir/t-paired/post-hoc/36", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 2, "dz": 0.5, "alpha": 0.05, "n_total": 3}, "note": "N=3 kabul"}
+{"id": "sinir/t-paired/a-priori/37", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": -0.5, "alpha": 0.05, "power": 0.8}, "note": "negatif dz"}
+{"id": "sinir/t-paired/a-priori/38", "input": {"test": "t-paired", "mode": "a-priori", "tails": 2, "dz": 1e-05, "alpha": 0.05, "power": 0.8}, "note": "dz 1e-5 red"}
+{"id": "sinir/t-paired/post-hoc/39", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 1, "dz": 10, "alpha": 0.05, "n_total": 3}, "note": "dz 10"}
+{"id": "sinir/t-paired/post-hoc/40", "input": {"test": "t-paired", "mode": "post-hoc", "tails": 1, "dz": 10.01, "alpha": 0.05, "n_total": 3}, "note": "dz 10.01"}
+{"id": "sinir/t-paired/a-priori/41", "input": {"test": "t-paired", "mode": "a-priori", "tails": 1, "dz": 0.02, "alpha": 0.05, "power": 0.95}, "note": "kucuk dz"}
+{"id": "sinir/chi2-contingency/post-hoc/42", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 0, "alpha": 0.05, "n_total": 50, "df": 2}, "note": "w=0"}
+{"id": "sinir/chi2-contingency/a-priori/43", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 1e-06, "alpha": 0.05, "power": 0.8, "df": 2}, "note": "w=1e-6"}
+{"id": "sinir/chi2-contingency/post-hoc/44", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 100, "alpha": 0.05, "n_total": 5, "df": 2}, "note": "w=100"}
+{"id": "sinir/chi2-contingency/post-hoc/45", "input": {"test": "chi2-contingency", "mode": "post-hoc", "w": 100.1, "alpha": 0.05, "n_total": 5, "df": 2}, "note": "w=100.1"}
+{"id": "sinir/chi2-contingency/a-priori/46", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.8, "df": 0}, "note": "df=0"}
+{"id": "sinir/chi2-contingency/a-priori/47", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.3, "alpha": 0.05, "power": 0.8, "df": 100}, "note": "df=100"}
+{"id": "sinir/chi2-contingency/a-priori/48", "input": {"test": "chi2-contingency", "mode": "a-priori", "w": 0.01, "alpha": 0.05, "power": 0.8, "df": 3}, "note": "kucuk w"}
+{"id": "sinir/multireg-r2/post-hoc/49", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0.15, "alpha": 0.05, "n_total": 7, "predictors": 5}, "note": "N=p+2 kabul mu"}
+{"id": "sinir/multireg-r2/post-hoc/50", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0.15, "alpha": 0.05, "n_total": 6, "predictors": 5}, "note": "N=p+1 red"}
+{"id": "sinir/multireg-r2/a-priori/51", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.15, "alpha": 0.05, "power": 0.8, "predictors": 0}, "note": "predictors 0"}
+{"id": "sinir/multireg-r2/post-hoc/52", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 0, "alpha": 0.05, "n_total": 50, "predictors": 2}, "note": "f2=0"}
+{"id": "sinir/multireg-r2/post-hoc/53", "input": {"test": "multireg-r2", "mode": "post-hoc", "f2": 100, "alpha": 0.05, "n_total": 10, "predictors": 2}, "note": "f2 buyuk"}
+{"id": "sinir/multireg-r2/a-priori/54", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 0.001, "alpha": 0.05, "power": 0.8, "predictors": 3}, "note": "kucuk f2"}
+{"id": "sinir/multireg-r2/a-priori/55", "input": {"test": "multireg-r2", "mode": "a-priori", "f2": 5, "alpha": 0.05, "power": 0.95, "predictors": 1}, "note": "p=1 buyuk f2"}

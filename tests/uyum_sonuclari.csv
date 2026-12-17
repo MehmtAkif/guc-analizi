@@ -1,0 +1,267 @@
+id,test,mode,durum,uyum,n_tam,rc,sure_s,tek_satir,code,aciklama,not_
+anova-oneway/a-priori/0,anova-oneway,a-priori,basarili,True,True,0,2.256,True,,,
+anova-oneway/a-priori/1,anova-oneway,a-priori,basarili,True,True,0,2.234,True,,,
+anova-oneway/a-priori/2,anova-oneway,a-priori,basarili,True,True,0,2.155,True,,,
+anova-oneway/a-priori/3,anova-oneway,a-priori,basarili,True,True,0,2.252,True,,,
+anova-oneway/a-priori/4,anova-oneway,a-priori,basarili,True,True,0,2.251,True,,,
+anova-oneway/a-priori/5,anova-oneway,a-priori,basarili,True,True,0,2.176,True,,,
+anova-oneway/a-priori/6,anova-oneway,a-priori,basarili,True,True,0,2.153,True,,,
+anova-oneway/a-priori/7,anova-oneway,a-priori,basarili,True,True,0,2.231,True,,,
+anova-oneway/a-priori/8,anova-oneway,a-priori,basarili,True,True,0,2.12,True,,,
+anova-oneway/a-priori/9,anova-oneway,a-priori,basarili,True,True,0,2.12,True,,,
+anova-oneway/a-priori/10,anova-oneway,a-priori,basarili,True,True,0,2.144,True,,,
+anova-oneway/a-priori/11,anova-oneway,a-priori,basarili,True,True,0,2.171,True,,,
+anova-oneway/a-priori/12,anova-oneway,a-priori,basarili,True,True,0,2.122,True,,,
+anova-oneway/a-priori/13,anova-oneway,a-priori,basarili,True,True,0,2.221,True,,,
+anova-oneway/a-priori/14,anova-oneway,a-priori,basarili,True,True,0,2.235,True,,,
+anova-oneway/a-priori/15,anova-oneway,a-priori,basarili,True,True,0,2.217,True,,,
+anova-oneway/a-priori/16,anova-oneway,a-priori,basarili,True,True,0,2.062,True,,,
+anova-oneway/a-priori/17,anova-oneway,a-priori,basarili,True,True,0,2.046,True,,,
+anova-oneway/a-priori/18,anova-oneway,a-priori,basarili,True,True,0,2.022,True,,,
+anova-oneway/a-priori/19,anova-oneway,a-priori,basarili,True,True,0,2.071,True,,,
+anova-oneway/a-priori/20,anova-oneway,a-priori,basarili,True,True,0,2.064,True,,,
+anova-oneway/a-priori/21,anova-oneway,a-priori,basarili,True,True,0,2.115,True,,,
+anova-oneway/a-priori/22,anova-oneway,a-priori,basarili,True,True,0,2.132,True,,,
+anova-oneway/a-priori/23,anova-oneway,a-priori,basarili,True,True,0,2.144,True,,,
+anova-oneway/a-priori/24,anova-oneway,a-priori,basarili,True,True,0,2.209,True,,,
+anova-oneway/a-priori/25,anova-oneway,a-priori,basarili,True,True,0,2.249,True,,,
+anova-oneway/a-priori/27,anova-oneway,a-priori,basarili,True,True,0,2.245,True,,,
+anova-oneway/a-priori/28,anova-oneway,a-priori,basarili,True,True,0,2.268,True,,,
+anova-oneway/a-priori/29,anova-oneway,a-priori,basarili,True,True,0,2.268,True,,,
+anova-oneway/a-priori/30,anova-oneway,a-priori,basarili,True,True,0,2.27,True,,,
+anova-oneway/a-priori/31,anova-oneway,a-priori,basarili,True,True,0,2.289,True,,,
+anova-oneway/a-priori/32,anova-oneway,a-priori,basarili,True,True,0,2.368,True,,,
+anova-oneway/a-priori/33,anova-oneway,a-priori,basarili,True,True,0,2.26,True,,,
+anova-oneway/a-priori/34,anova-oneway,a-priori,basarili,True,True,0,2.288,True,,,
+anova-oneway/a-priori/35,anova-oneway,a-priori,basarili,True,True,0,2.223,True,,,
+anova-oneway/a-priori/36,anova-oneway,a-priori,basarili,True,True,0,2.242,True,,,
+anova-oneway/a-priori/37,anova-oneway,a-priori,basarili,True,True,0,2.309,True,,,
+anova-oneway/a-priori/38,anova-oneway,a-priori,basarili,True,True,0,2.262,True,,,
+anova-oneway/a-priori/39,anova-oneway,a-priori,basarili,True,True,0,2.326,True,,,
+anova-oneway/post-hoc/40,anova-oneway,post-hoc,basarili,True,True,0,2.268,True,,,
+anova-oneway/post-hoc/49,anova-oneway,post-hoc,basarili,True,True,0,2.167,True,,,
+anova-oneway/post-hoc/51,anova-oneway,post-hoc,basarili,True,True,0,2.159,True,,,
+anova-oneway/post-hoc/53,anova-oneway,post-hoc,basarili,True,True,0,2.162,True,,,
+anova-oneway/post-hoc/54,anova-oneway,post-hoc,basarili,True,True,0,2.149,True,,,
+anova-oneway/compromise/56,anova-oneway,compromise,basarili,True,True,0,2.162,True,,,
+anova-oneway/compromise/57,anova-oneway,compromise,basarili,True,True,0,2.139,True,,,
+anova-oneway/compromise/58,anova-oneway,compromise,basarili,True,True,0,2.166,True,,,
+anova-oneway/compromise/60,anova-oneway,compromise,basarili,True,True,0,2.176,True,,,
+anova-oneway/criterion/62,anova-oneway,criterion,basarili,True,True,0,2.063,True,,,
+anova-oneway/criterion/63,anova-oneway,criterion,basarili,True,True,0,2.05,True,,,
+anova-oneway/criterion/64,anova-oneway,criterion,basarili,True,True,0,2.09,True,,,
+anova-oneway/criterion/65,anova-oneway,criterion,basarili,True,True,0,2.112,True,,,
+anova-oneway/criterion/66,anova-oneway,criterion,basarili,True,True,0,2.084,True,,,
+anova-oneway/criterion/67,anova-oneway,criterion,basarili,True,True,0,2.102,True,,,
+anova-oneway/sensitivity/68,anova-oneway,sensitivity,basarili,True,True,0,2.087,True,,,
+anova-oneway/sensitivity/69,anova-oneway,sensitivity,basarili,True,True,0,2.142,True,,,
+anova-oneway/sensitivity/70,anova-oneway,sensitivity,basarili,True,True,0,1.991,True,,,
+anova-oneway/sensitivity/71,anova-oneway,sensitivity,basarili,True,True,0,1.99,True,,,
+anova-oneway/sensitivity/73,anova-oneway,sensitivity,basarili,True,True,0,1.999,True,,,
+anova-oneway/a-priori/83,anova-oneway,a-priori,sozlesme_karari,True,,2,2.015,True,INVALID_VALUE,groups=2.5 tam sayi degil (G*Power yuvarlar/0 sayar; sozlesme INVALID_VALUE),groups ondalik
+anova-oneway/a-priori/84,anova-oneway,a-priori,basarili,True,True,0,2.014,True,,,cok grup
+anova-oneway/a-priori/85,anova-oneway,a-priori,basarili,False,False,0,2.031,True,,df2: gp=963468903 biz=963468888; n_total: gp=963468906 biz=963468891,cok kucuk f
+anova-oneway/post-hoc/89,anova-oneway,post-hoc,sozlesme_karari,True,,2,2.018,True,OUT_OF_RANGE,f=0 (G*Power post-hoc/compromise/criterion modunda kabul eder; sozlesme >0 der),post-hoc f=0
+anova-oneway/criterion/91,anova-oneway,criterion,basarili,True,True,0,2.036,True,,,criterion uc
+anova-oneway/a-priori/26,anova-oneway,a-priori,hata_beklenen,True,,2,2.002,True,INCONSISTENT,,
+anova-oneway/post-hoc/41,anova-oneway,post-hoc,basarili,True,True,0,2.014,True,,,
+anova-oneway/post-hoc/42,anova-oneway,post-hoc,basarili,True,True,0,2.026,True,,,
+anova-oneway/post-hoc/43,anova-oneway,post-hoc,basarili,True,True,0,2.008,True,,,
+anova-oneway/post-hoc/44,anova-oneway,post-hoc,hata_beklenen,True,,2,2.009,True,INCONSISTENT,,
+anova-oneway/post-hoc/45,anova-oneway,post-hoc,hata_beklenen,True,,2,2.017,True,INCONSISTENT,,
+anova-oneway/post-hoc/46,anova-oneway,post-hoc,basarili,True,True,0,2.084,True,,,
+anova-oneway/post-hoc/47,anova-oneway,post-hoc,hata_beklenen,True,,2,2.199,True,INCONSISTENT,,
+anova-oneway/post-hoc/48,anova-oneway,post-hoc,basarili,True,True,0,2.166,True,,,
+anova-oneway/post-hoc/50,anova-oneway,post-hoc,basarili,True,True,0,2.209,True,,,
+anova-oneway/post-hoc/52,anova-oneway,post-hoc,basarili,True,True,0,2.234,True,,,
+anova-oneway/post-hoc/55,anova-oneway,post-hoc,basarili,True,True,0,2.258,True,,,
+anova-oneway/compromise/59,anova-oneway,compromise,basarili,True,True,0,2.278,True,,,
+anova-oneway/compromise/61,anova-oneway,compromise,basarili,True,True,0,2.225,True,,,
+anova-oneway/sensitivity/72,anova-oneway,sensitivity,basarili,True,True,0,2.24,True,,,
+anova-oneway/sensitivity/74,anova-oneway,sensitivity,basarili,True,True,0,2.062,True,,,
+anova-oneway/a-priori/75,anova-oneway,a-priori,hata_beklenen,True,,2,2.17,True,OUT_OF_RANGE,,f=0
+anova-oneway/a-priori/76,anova-oneway,a-priori,hata_beklenen,True,,2,2.131,True,OUT_OF_RANGE,,negatif f
+anova-oneway/a-priori/77,anova-oneway,a-priori,hata_beklenen,True,,2,2.152,True,OUT_OF_RANGE,,alpha=0
+anova-oneway/a-priori/78,anova-oneway,a-priori,hata_beklenen,True,,2,2.215,True,OUT_OF_RANGE,,alpha=1
+anova-oneway/a-priori/79,anova-oneway,a-priori,hata_beklenen,True,,2,2.188,True,OUT_OF_RANGE,,power=1
+anova-oneway/a-priori/80,anova-oneway,a-priori,hata_beklenen,True,,2,2.136,True,OUT_OF_RANGE,,power=0
+anova-oneway/a-priori/81,anova-oneway,a-priori,hata_beklenen,True,,2,2.238,True,OUT_OF_RANGE,,groups=1
+anova-oneway/a-priori/82,anova-oneway,a-priori,hata_beklenen,True,,2,2.17,True,OUT_OF_RANGE,,groups=0
+anova-oneway/a-priori/86,anova-oneway,a-priori,hata_beklenen,True,,2,2.158,True,INVALID_VALUE,,sayi degil
+anova-oneway/post-hoc/87,anova-oneway,post-hoc,hata_beklenen,True,,2,2.144,True,INCONSISTENT,,N<k
+anova-oneway/post-hoc/88,anova-oneway,post-hoc,sozlesme_karari,True,,2,2.185,True,INVALID_VALUE,n_total=100.5 tam sayi degil (G*Power yuvarlar/0 sayar; sozlesme INVALID_VALUE),N ondalik
+anova-oneway/compromise/90,anova-oneway,compromise,hata_beklenen,True,,2,2.186,True,OUT_OF_RANGE,,q=0
+anova-oneway/sensitivity/92,anova-oneway,sensitivity,hata_beklenen,True,,2,2.135,True,INCONSISTENT,,power<alpha
+t2-indep/a-priori/0,t2-indep,a-priori,basarili,True,True,0,2.188,True,,,
+t2-indep/a-priori/1,t2-indep,a-priori,basarili,True,True,0,2.153,True,,,
+t2-indep/a-priori/2,t2-indep,a-priori,basarili,True,True,0,2.154,True,,,
+t2-indep/a-priori/3,t2-indep,a-priori,basarili,True,True,0,2.06,True,,,
+t2-indep/a-priori/4,t2-indep,a-priori,basarili,True,True,0,2.079,True,,,
+t2-indep/a-priori/5,t2-indep,a-priori,basarili,True,True,0,2.025,True,,,
+t2-indep/a-priori/6,t2-indep,a-priori,basarili,True,True,0,2.048,True,,,
+t2-indep/a-priori/7,t2-indep,a-priori,basarili,True,True,0,2.04,True,,,
+t2-indep/a-priori/8,t2-indep,a-priori,basarili,True,True,0,2.02,True,,,
+t2-indep/a-priori/9,t2-indep,a-priori,basarili,True,True,0,2.048,True,,,
+t2-indep/a-priori/10,t2-indep,a-priori,basarili,True,True,0,2.038,True,,,
+t2-indep/a-priori/11,t2-indep,a-priori,basarili,True,True,0,2.036,True,,,
+t2-indep/a-priori/12,t2-indep,a-priori,basarili,True,True,0,2.028,True,,,
+t2-indep/a-priori/13,t2-indep,a-priori,basarili,True,True,0,2.069,True,,,
+t2-indep/a-priori/14,t2-indep,a-priori,basarili,True,True,0,2.08,True,,,
+t2-indep/a-priori/15,t2-indep,a-priori,basarili,True,True,0,2.116,True,,,
+t2-indep/post-hoc/16,t2-indep,post-hoc,basarili,True,True,0,2.057,True,,,
+t2-indep/post-hoc/17,t2-indep,post-hoc,basarili,True,True,0,2.058,True,,,
+t2-indep/post-hoc/18,t2-indep,post-hoc,basarili,True,True,0,2.066,True,,,
+t2-indep/post-hoc/19,t2-indep,post-hoc,basarili,True,True,0,2.063,True,,,
+t2-indep/post-hoc/20,t2-indep,post-hoc,sozlesme_karari,True,,2,2.048,True,OUT_OF_RANGE,d=-0.5 <= 0 (G*Power kabul eder; sozlesme d>0 der),
+t2-indep/post-hoc/21,t2-indep,post-hoc,sozlesme_karari,True,,2,2.025,True,OUT_OF_RANGE,n1=1 < 2 (G*Power kabul eder; sozlesme >=2 der),
+t2-indep/compromise/22,t2-indep,compromise,basarili,True,True,0,2.021,True,,,
+t2-indep/criterion/23,t2-indep,criterion,basarili,True,True,0,2.025,True,,,
+t2-indep/sensitivity/24,t2-indep,sensitivity,basarili,True,True,0,2.018,True,,,
+t-paired/a-priori/25,t-paired,a-priori,basarili,True,True,0,2.034,True,,,
+t-paired/a-priori/26,t-paired,a-priori,basarili,True,True,0,2.026,True,,,
+t-paired/a-priori/27,t-paired,a-priori,basarili,True,True,0,2.07,True,,,
+t-paired/a-priori/28,t-paired,a-priori,basarili,True,True,0,2.055,True,,,
+t-paired/a-priori/29,t-paired,a-priori,basarili,True,True,0,2.083,True,,,
+t-paired/a-priori/30,t-paired,a-priori,basarili,True,True,0,2.065,True,,,
+t-paired/post-hoc/31,t-paired,post-hoc,basarili,True,True,0,2.074,True,,,
+t-paired/post-hoc/32,t-paired,post-hoc,hata_beklenen,True,,2,2.064,True,OUT_OF_RANGE,,
+t-paired/post-hoc/33,t-paired,post-hoc,hata_beklenen,True,,2,2.087,True,OUT_OF_RANGE,,
+t-paired/compromise/34,t-paired,compromise,basarili,True,True,0,2.103,True,,,
+t-paired/criterion/35,t-paired,criterion,basarili,True,True,0,2.08,True,,,
+t-paired/sensitivity/36,t-paired,sensitivity,basarili,True,True,0,2.054,True,,,
+chi2-contingency/a-priori/37,chi2-contingency,a-priori,basarili,True,True,0,2.05,True,,,
+chi2-contingency/a-priori/38,chi2-contingency,a-priori,basarili,True,True,0,2.047,True,,,
+chi2-contingency/a-priori/39,chi2-contingency,a-priori,basarili,True,True,0,2.042,True,,,
+chi2-contingency/a-priori/40,chi2-contingency,a-priori,basarili,True,True,0,2.037,True,,,
+chi2-contingency/a-priori/41,chi2-contingency,a-priori,basarili,True,True,0,2.051,True,,,
+chi2-contingency/a-priori/42,chi2-contingency,a-priori,basarili,True,True,0,2.049,True,,,
+chi2-contingency/post-hoc/43,chi2-contingency,post-hoc,basarili,True,True,0,2.136,True,,,
+chi2-contingency/post-hoc/44,chi2-contingency,post-hoc,sozlesme_karari,True,,2,2.098,True,OUT_OF_RANGE,n_total=1 < 2 (G*Power kabul eder; sozlesme >=2 der),
+chi2-contingency/compromise/45,chi2-contingency,compromise,basarili,True,True,0,2.151,True,,,
+chi2-contingency/criterion/46,chi2-contingency,criterion,basarili,True,True,0,2.121,True,,,
+chi2-contingency/sensitivity/47,chi2-contingency,sensitivity,basarili,True,True,0,2.107,True,,,
+multireg-r2/a-priori/48,multireg-r2,a-priori,basarili,True,True,0,2.177,True,,,
+multireg-r2/a-priori/49,multireg-r2,a-priori,basarili,True,True,0,2.138,True,,,
+multireg-r2/a-priori/50,multireg-r2,a-priori,basarili,True,True,0,2.172,True,,,
+multireg-r2/a-priori/51,multireg-r2,a-priori,basarili,True,True,0,2.205,True,,,
+multireg-r2/a-priori/52,multireg-r2,a-priori,basarili,True,True,0,2.233,True,,,
+multireg-r2/post-hoc/53,multireg-r2,post-hoc,basarili,True,True,0,2.157,True,,,
+multireg-r2/post-hoc/54,multireg-r2,post-hoc,hata_beklenen,True,,2,2.188,True,INCONSISTENT,,
+multireg-r2/compromise/55,multireg-r2,compromise,basarili,True,True,0,2.223,True,,,
+multireg-r2/criterion/56,multireg-r2,criterion,basarili,True,True,0,2.187,True,,,
+multireg-r2/sensitivity/57,multireg-r2,sensitivity,basarili,True,True,0,2.211,True,,,
+sinir/anova-oneway/post-hoc/0,anova-oneway,post-hoc,basarili,True,True,0,2.212,True,,,alpha ust sinir 0.9999999 kabul
+sinir/anova-oneway/post-hoc/1,anova-oneway,post-hoc,hata_beklenen,True,,2,2.055,True,OUT_OF_RANGE,,alpha 0.99999995 red (mesaj 1 der)
+sinir/anova-oneway/post-hoc/2,anova-oneway,post-hoc,basarili,True,True,0,2.064,True,,,alpha alt sinir 1e-7 kabul
+sinir/anova-oneway/post-hoc/3,anova-oneway,post-hoc,hata_beklenen,True,,2,2.132,True,OUT_OF_RANGE,,alpha 9.9e-8 red
+sinir/anova-oneway/post-hoc/4,anova-oneway,post-hoc,basarili,True,True,0,2.094,True,,,f=50 kabul
+sinir/anova-oneway/post-hoc/5,anova-oneway,post-hoc,hata_beklenen,True,,2,2.07,True,OUT_OF_RANGE,,f=50.0001 red
+sinir/anova-oneway/a-priori/6,anova-oneway,a-priori,basarili,False,True,0,2.092,True,,ncp: gp=7.8554414 biz=7.84886050933; df2: gp=7.8554e+12 biz=7848860509328; n_total: gp=7.8554e+12 biz=7848860509330,f=1e-6 a priori kabul mu
+sinir/anova-oneway/a-priori/7,anova-oneway,a-priori,hata_beklenen,True,,2,2.021,True,OUT_OF_RANGE,,f=9e-7 a priori red
+sinir/anova-oneway/a-priori/8,anova-oneway,a-priori,basarili,True,True,0,2.022,True,,,power 0.9999999 kabul
+sinir/anova-oneway/compromise/9,anova-oneway,compromise,basarili,True,True,0,2.009,True,,,q=0.01 kabul
+sinir/anova-oneway/compromise/10,anova-oneway,compromise,basarili,True,True,0,1.993,True,,,q=100 kabul
+sinir/anova-oneway/compromise/11,anova-oneway,compromise,hata_beklenen,True,,2,1.969,True,OUT_OF_RANGE,,q=100.01 red
+sinir/anova-oneway/a-priori/12,anova-oneway,a-priori,sozlesme_karari,True,,2,1.971,True,INVALID_VALUE,groups=2.4 tam sayi degil (G*Power yuvarlar/0 sayar; sozlesme INVALID_VALUE),groups 2.4 -> 2 mi
+sinir/anova-oneway/post-hoc/13,anova-oneway,post-hoc,sozlesme_karari,True,,2,1.949,True,INVALID_VALUE,n_total=100.4 tam sayi degil (G*Power yuvarlar/0 sayar; sozlesme INVALID_VALUE),N 100.4 -> 100 mu
+sinir/anova-oneway/sensitivity/14,anova-oneway,sensitivity,basarili,True,True,0,1.955,True,,,N=k+1 uyari
+sinir/anova-oneway/criterion/15,anova-oneway,criterion,basarili,True,True,0,1.944,True,,,"kriter, N kat degil"
+sinir/anova-oneway/a-priori/16,anova-oneway,a-priori,basarili,True,True,0,1.946,True,,,f=0.005 cok buyuk N
+sinir/anova-oneway/a-priori/17,anova-oneway,a-priori,basarili,True,True,0,1.981,True,,,f=0.001
+sinir/anova-oneway/a-priori/18,anova-oneway,a-priori,basarili,True,True,0,1.935,True,,,k=50
+sinir/anova-oneway/a-priori/19,anova-oneway,a-priori,basarili,True,True,0,1.957,True,,,k=2 alpha cok kucuk
+sinir/t2-indep/a-priori/20,t2-indep,a-priori,basarili,True,True,0,1.938,True,,,oran 0.01 kabul
+sinir/t2-indep/a-priori/21,t2-indep,a-priori,basarili,True,True,0,1.934,True,,,oran 100 kabul
+sinir/t2-indep/a-priori/22,t2-indep,a-priori,hata_beklenen,True,,2,1.956,True,OUT_OF_RANGE,,oran 0.0099 red
+sinir/t2-indep/a-priori/23,t2-indep,a-priori,hata_beklenen,True,,2,1.946,True,OUT_OF_RANGE,,oran 100.01 red
+sinir/t2-indep/a-priori/24,t2-indep,a-priori,basarili,False,False,0,2.038,True,,ncp: gp=2.8014006 biz=2.8015817870267505; df: gp=313913820890 biz=313954420374; n1: gp=156956910446 biz=156977210188; n2: gp=156956910446 biz=156977210188; n_total: gp=313913820892 biz=313954420376; actual_power: gp=0.8000796 biz=0.8000000000012883,d=1e-5 red
+sinir/t2-indep/a-priori/25,t2-indep,a-priori,sozlesme_karari,True,,2,1.969,True,OUT_OF_RANGE,d=-0.5 <= 0 (G*Power kabul eder; sozlesme d>0 der),negatif d a priori
+sinir/t2-indep/a-priori/26,t2-indep,a-priori,sozlesme_karari,True,,2,1.978,True,OUT_OF_RANGE,d=-0.5 <= 0 (G*Power kabul eder; sozlesme d>0 der),negatif d tek kuyruk
+sinir/t2-indep/post-hoc/27,t2-indep,post-hoc,sozlesme_karari,True,,2,1.982,True,OUT_OF_RANGE,d=-0.5 <= 0 (G*Power kabul eder; sozlesme d>0 der),negatif d tek kuyruk
+sinir/t2-indep/post-hoc/28,t2-indep,post-hoc,basarili,True,True,0,1.957,True,,,d=20 kabul
+sinir/t2-indep/post-hoc/29,t2-indep,post-hoc,hata_beklenen,True,,2,1.937,True,OUT_OF_RANGE,,d=20.01 red
+sinir/t2-indep/a-priori/30,t2-indep,a-priori,basarili,True,True,0,1.968,True,,,oran 3 
+sinir/t2-indep/a-priori/31,t2-indep,a-priori,basarili,True,True,0,1.966,True,,,oran 0.6
+sinir/t2-indep/a-priori/32,t2-indep,a-priori,basarili,True,True,0,1.949,True,,,oran 1.5 cift
+sinir/t2-indep/a-priori/33,t2-indep,a-priori,basarili,True,True,0,2.006,True,,,oran 2.5
+sinir/t2-indep/a-priori/34,t2-indep,a-priori,basarili,True,True,0,2.005,True,,,kucuk d
+sinir/t2-indep/sensitivity/35,t2-indep,sensitivity,basarili,True,True,0,2.017,True,,,tek kuyruk esitsiz
+sinir/t-paired/post-hoc/36,t-paired,post-hoc,basarili,True,True,0,2.041,True,,,N=3 kabul
+sinir/t-paired/a-priori/37,t-paired,a-priori,sozlesme_karari,True,,2,2.024,True,OUT_OF_RANGE,dz=-0.5 <= 0 (G*Power kabul eder; sozlesme d>0 der),negatif dz
+sinir/t-paired/a-priori/38,t-paired,a-priori,basarili,False,False,0,2.074,True,,ncp: gp=2.8015758 biz=2.8015817870624447; df: gp=78488272180 biz=78488605095; n_total: gp=78488272181 biz=78488605096; actual_power: gp=0.8000265 biz=0.8000000000040837,dz 1e-5 red
+sinir/t-paired/post-hoc/39,t-paired,post-hoc,basarili,True,True,0,2.072,True,,,dz 10
+sinir/t-paired/post-hoc/40,t-paired,post-hoc,basarili,True,True,0,2.087,True,,,dz 10.01
+sinir/t-paired/a-priori/41,t-paired,a-priori,basarili,True,True,0,2.031,True,,,kucuk dz
+sinir/chi2-contingency/post-hoc/42,chi2-contingency,post-hoc,sozlesme_karari,True,,2,2.053,True,OUT_OF_RANGE,w=0 (G*Power post-hoc/compromise/criterion modunda kabul eder; sozlesme >0 der),w=0
+sinir/chi2-contingency/a-priori/43,chi2-contingency,a-priori,basarili,True,True,0,2.051,True,,,w=1e-6
+sinir/chi2-contingency/post-hoc/44,chi2-contingency,post-hoc,basarili,True,True,0,2.07,True,,,w=100
+sinir/chi2-contingency/post-hoc/45,chi2-contingency,post-hoc,basarili,True,True,0,2.021,True,,,w=100.1
+sinir/chi2-contingency/a-priori/46,chi2-contingency,a-priori,hata_beklenen,True,,2,2.07,True,OUT_OF_RANGE,,df=0
+sinir/chi2-contingency/a-priori/47,chi2-contingency,a-priori,basarili,True,True,0,2.047,True,,,df=100
+sinir/chi2-contingency/a-priori/48,chi2-contingency,a-priori,basarili,True,True,0,2.041,True,,,kucuk w
+sinir/multireg-r2/post-hoc/49,multireg-r2,post-hoc,basarili,True,True,0,2.017,True,,,N=p+2 kabul mu
+sinir/multireg-r2/post-hoc/50,multireg-r2,post-hoc,hata_beklenen,True,,2,2.017,True,INCONSISTENT,,N=p+1 red
+sinir/multireg-r2/a-priori/51,multireg-r2,a-priori,hata_beklenen,True,,2,2.016,True,OUT_OF_RANGE,,predictors 0
+sinir/multireg-r2/post-hoc/52,multireg-r2,post-hoc,sozlesme_karari,True,,2,1.971,True,OUT_OF_RANGE,f2=0 (G*Power post-hoc/compromise/criterion modunda kabul eder; sozlesme >0 der),f2=0
+sinir/multireg-r2/post-hoc/53,multireg-r2,post-hoc,hata_beklenen,True,,2,1.999,True,OUT_OF_RANGE,,f2 buyuk
+sinir/multireg-r2/a-priori/54,multireg-r2,a-priori,basarili,True,True,0,1.988,True,,,kucuk f2
+sinir/multireg-r2/a-priori/55,multireg-r2,a-priori,basarili,True,True,0,1.981,True,,,p=1 buyuk f2
+ajan/S01,anova-oneway,a-priori,basarili,True,True,0,1.986,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S02,t2-indep,a-priori,basarili,True,True,0,1.908,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S03,t-paired,a-priori,basarili,True,True,0,1.92,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S04,anova-oneway,post-hoc,basarili,True,True,0,1.982,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S05,chi2-contingency,a-priori,basarili,True,True,0,1.957,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S06,multireg-r2,a-priori,basarili,True,True,0,1.998,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S07,t2-indep,a-priori,basarili,True,True,0,1.972,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S08,anova-oneway,a-priori,basarili,True,True,0,1.972,True,,,ajan degerlendirme sorusu beklenen degeri
+ajan/S09,anova-oneway,sensitivity,basarili,True,True,0,1.974,True,,,ajan degerlendirme sorusu beklenen degeri
+pub:t2-indep/a-priori,t2-indep,a-priori,basarili,True,True,0,2.008,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t2-indep/post-hoc,t2-indep,post-hoc,basarili,True,True,0,1.966,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t2-indep/compromise,t2-indep,compromise,basarili,True,True,0,1.971,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t2-indep/criterion,t2-indep,criterion,basarili,True,True,0,2.013,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t2-indep/sensitivity,t2-indep,sensitivity,basarili,True,True,0,1.976,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t-paired/a-priori,t-paired,a-priori,basarili,True,True,0,1.986,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t-paired/post-hoc,t-paired,post-hoc,basarili,True,True,0,2.015,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t-paired/compromise,t-paired,compromise,basarili,True,True,0,2.021,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t-paired/criterion,t-paired,criterion,basarili,True,True,0,2.085,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:t-paired/sensitivity,t-paired,sensitivity,basarili,True,True,0,2.083,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:anova-oneway/a-priori,anova-oneway,a-priori,basarili,True,True,0,2.105,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:anova-oneway/post-hoc,anova-oneway,post-hoc,basarili,True,True,0,2.09,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:anova-oneway/compromise,anova-oneway,compromise,basarili,True,True,0,2.124,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:anova-oneway/criterion,anova-oneway,criterion,basarili,True,True,0,2.126,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:anova-oneway/sensitivity,anova-oneway,sensitivity,basarili,True,True,0,2.174,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:chi2-contingency/a-priori,chi2-contingency,a-priori,basarili,True,True,0,2.179,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:chi2-contingency/post-hoc,chi2-contingency,post-hoc,basarili,True,True,0,2.284,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:chi2-contingency/compromise,chi2-contingency,compromise,basarili,True,True,0,2.232,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:chi2-contingency/criterion,chi2-contingency,criterion,basarili,True,True,0,2.239,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:chi2-contingency/sensitivity,chi2-contingency,sensitivity,basarili,True,True,0,2.216,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:multireg-r2/a-priori,multireg-r2,a-priori,basarili,True,True,0,2.243,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:multireg-r2/post-hoc,multireg-r2,post-hoc,basarili,True,True,0,2.292,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:multireg-r2/compromise,multireg-r2,compromise,basarili,True,True,0,2.235,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:multireg-r2/criterion,multireg-r2,criterion,basarili,True,True,0,2.339,True,,,CONTRACT.md Bolum 9 acik vektor
+pub:multireg-r2/sensitivity,multireg-r2,sensitivity,basarili,True,True,0,2.132,True,,,CONTRACT.md Bolum 9 acik vektor
+contract:t2-indep/a-priori,t2-indep,a-priori,basarili,True,True,0,2.118,True,,,CONTRACT.md Bolum 9
+contract:t2-indep/post-hoc,t2-indep,post-hoc,basarili,True,True,0,2.122,True,,,CONTRACT.md Bolum 9
+contract:t2-indep/compromise,t2-indep,compromise,basarili,True,True,0,2.127,True,,,CONTRACT.md Bolum 9
+contract:t2-indep/criterion,t2-indep,criterion,basarili,True,True,0,2.127,True,,,CONTRACT.md Bolum 9
+contract:t2-indep/sensitivity,t2-indep,sensitivity,basarili,True,True,0,2.121,True,,,CONTRACT.md Bolum 9
+contract:t-paired/a-priori,t-paired,a-priori,basarili,True,True,0,2.083,True,,,CONTRACT.md Bolum 9
+contract:t-paired/post-hoc,t-paired,post-hoc,basarili,True,True,0,2.042,True,,,CONTRACT.md Bolum 9
+contract:t-paired/compromise,t-paired,compromise,basarili,True,True,0,1.994,True,,,CONTRACT.md Bolum 9
+contract:t-paired/criterion,t-paired,criterion,basarili,True,True,0,1.959,True,,,CONTRACT.md Bolum 9
+contract:t-paired/sensitivity,t-paired,sensitivity,basarili,True,True,0,1.968,True,,,CONTRACT.md Bolum 9
+contract:anova-oneway/a-priori,anova-oneway,a-priori,basarili,True,True,0,1.954,True,,,CONTRACT.md Bolum 9
+contract:anova-oneway/post-hoc,anova-oneway,post-hoc,basarili,True,True,0,1.949,True,,,CONTRACT.md Bolum 9
+contract:anova-oneway/compromise,anova-oneway,compromise,basarili,True,True,0,1.934,True,,,CONTRACT.md Bolum 9
+contract:anova-oneway/criterion,anova-oneway,criterion,basarili,True,True,0,1.91,True,,,CONTRACT.md Bolum 9
+contract:anova-oneway/sensitivity,anova-oneway,sensitivity,basarili,True,True,0,1.902,True,,,CONTRACT.md Bolum 9
+contract:chi2-contingency/a-priori,chi2-contingency,a-priori,basarili,True,True,0,1.932,True,,,CONTRACT.md Bolum 9
+contract:chi2-contingency/post-hoc,chi2-contingency,post-hoc,basarili,True,True,0,1.933,True,,,CONTRACT.md Bolum 9
+contract:chi2-contingency/compromise,chi2-contingency,compromise,basarili,True,True,0,1.928,True,,,CONTRACT.md Bolum 9
+contract:chi2-contingency/criterion,chi2-contingency,criterion,basarili,True,True,0,1.946,True,,,CONTRACT.md Bolum 9
+contract:chi2-contingency/sensitivity,chi2-contingency,sensitivity,basarili,True,True,0,1.884,True,,,CONTRACT.md Bolum 9
+contract:multireg-r2/a-priori,multireg-r2,a-priori,basarili,True,True,0,1.87,True,,,CONTRACT.md Bolum 9
+contract:multireg-r2/post-hoc,multireg-r2,post-hoc,basarili,True,True,0,1.818,True,,,CONTRACT.md Bolum 9
+contract:multireg-r2/compromise,multireg-r2,compromise,basarili,True,True,0,1.799,True,,,CONTRACT.md Bolum 9
+contract:multireg-r2/criterion,multireg-r2,criterion,basarili,True,True,0,1.628,True,,,CONTRACT.md Bolum 9
+contract:multireg-r2/sensitivity,multireg-r2,sensitivity,basarili,True,True,0,1.638,True,,,CONTRACT.md Bolum 9
