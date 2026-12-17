@@ -177,7 +177,11 @@ Modlara göre hangi alanların zorunlu olduğu sözleşme Bölüm 4'teki tablola
   - `rea doctor --client claude_code --provider ghidra --skill` → **`healthy: true`** (Node 24.24.0, Ghidra 12.2 headless, Claude Code
     kaydı uyumlu, skill sürüm 64). Tam çıktı: [docs/rea-doctor.txt](docs/rea-doctor.txt). Kullanıcı yolları maskelendi.
     `environment_healthy: false` yalnızca kurulmamış diğer sağlayıcılardan (IDA, JADX, Hopper) geliyor.
-  - Claude Code oturumunda sorunun ekran görüntüsü: [docs/rea-kontrol.png](docs/rea-kontrol.png)
+  - Claude Code oturumunda sorunun ekran görüntüsü: [docs/rea-kontrol.png](docs/rea-kontrol.png). Yeni oturumda `rea` MCP araçları
+    (`open_binary`, `procedure_pseudo_code`, `decompile_all`, `xrefs` …) ve `reverse-engineer-anything` skill'i yüklü görünüyor.
+    Ajan Ghidra'yı "yapılandırılmış ama çalıştığı gözlemlenmedi" diye niteliyor. Çalıştığının kanıtı yukarıdaki `rea doctor` çıktısı
+    (Ghidra 12.2 headless sağlıklı) ve bu ödevde GPowerNT.exe üzerinde gerçekten yapılan `rea decompile-all --provider ghidra`
+    (8064 fonksiyon; LEDGER'daki bütün [REA] adresleri bu çıktıdan).
 - Temiz oda: inceleme (oturum 1) ve yazım (oturum 2) ayrı ajan oturumları. İlk istemler `prompts/` altında. Yazım oturumu LEDGER'ı,
   decompile çıktısını ve `tools/`'u görmedi; transkriptinde bu dosyalara hiç erişim yok.
 - `HALLUCINATIONS.md`: 11 madde (ne iddia edildi, gerçek ne, nasıl fark edildi, hangi test yakalıyor).
