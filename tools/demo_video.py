@@ -2,16 +2,24 @@
 
 Komutlar GERCEKTEN calistirilir; cikti ve cikis kodu yakalanir ve terminal goruntusu olarak cizilir (yazilan komut
 animasyonu + cikti). Hicbir cikti elle yazilmaz. Gerekenler: .venv (pip install -e .), ffmpeg, Pillow, ag (ajan adimi).
-Kullanim: python tools/demo_video.py"""
+Kullanim: python tools/demo_video.py                          -> docs/demo.mp4 (1280x720)
+          python tools/demo_video.py --olcek 1.5 --cikti x.mp4 -> 1920x1080 (YouTube), ayni duzen 1.5 kat"""
 import json, os, shutil, subprocess, sys, tempfile, textwrap
 
 from PIL import Image, ImageDraw, ImageFont
 
+for _akis in (sys.stdout, sys.stderr):  # Windows cp1254 konsolunda "→" gibi karakterler cokmesin
+    if hasattr(_akis, 'reconfigure'):
+        _akis.reconfigure(encoding='utf-8')
+
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 BIN = os.path.join(KOK, '.venv', 'Scripts')
-W, H, FPS = 1280, 720, 10
-FONT = ImageFont.truetype('C:/Windows/Fonts/consola.ttf', 19)
-FONT_B = ImageFont.truetype('C:/Windows/Fonts/consolab.ttf', 19)
+OLCEK = float(sys.argv[sys.argv.index('--olcek') + 1]) if '--olcek' in sys.argv else 1.0
+HEDEF = sys.argv[sys.argv.index('--cikti') + 1] if '--cikti' in sys.argv else os.path.join(KOK, 'docs', 'demo.mp4')
+W, H, FPS = round(1280 * OLCEK), round(720 * OLCEK), 10
+FONT = ImageFont.truetype('C:/Windows/Fonts/consola.ttf', round(19 * OLCEK))
+FONT_B = ImageFont.truetype('C:/Windows/Fonts/consolab.ttf', round(19 * OLCEK))
+O = lambda v: round(v * OLCEK)  # 1280x720 duzenindeki piksel degerlerini olcekle
 SATIR, SUTUN = 25, 108
 BG, FG, PROMPT, DIM, OK, ERR, BASLIK = (24, 26, 33), (220, 223, 228), (110, 190, 255), (140, 146, 160), (120, 210, 140), (240, 120, 110), (255, 205, 110)
 
@@ -59,11 +67,11 @@ def sar(metin):
 
 def ciz(satirlar):
     im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, W, 30], fill=(40, 43, 54))
-    d.text((14, 5), 'gpower-clone — 60 sn CLI demosu (YZM301 Ödev 5, G*Power davranışının temiz oda yeniden yazımı)', font=FONT, fill=DIM)
-    y = 44
+    d.rectangle([0, 0, W, O(30)], fill=(40, 43, 54))
+    d.text((O(14), O(5)), 'gpower-clone — 60 sn CLI demosu (YZM301 Ödev 5, G*Power davranışının temiz oda yeniden yazımı)', font=FONT, fill=DIM)
+    y = O(44)
     for renk, kalin, s in satirlar[-SATIR:]:
-        d.text((18, y), s, font=FONT_B if kalin else FONT, fill=renk); y += 26
+        d.text((O(18), y), s, font=FONT_B if kalin else FONT, fill=renk); y += O(26)
     return im
 
 
@@ -86,9 +94,10 @@ def main():
         kareler += [ciz(ekran)] * (bekle * FPS)
     for i, im in enumerate(kareler):
         im.save(os.path.join(tmp, f'{i:05d}.png'))
-    hedef = os.path.join(KOK, 'docs', 'demo.mp4')
+    hedef = HEDEF
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.png'),
-                    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '28', hedef], check=True)
+                    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '28' if OLCEK == 1.0 else '18', '-movflags', '+faststart',
+                    hedef], check=True)
     shutil.rmtree(tmp)
     print(hedef, f'{len(kareler) / FPS:.1f} s', os.path.getsize(hedef) // 1024, 'KB')
 
