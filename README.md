@@ -59,6 +59,8 @@ Bu komut `gpower-clone`, `gpower-clone-mcp` ve `gpower-clone-ajan` komutlarını
 
 ## Demo videosu
 
+**YouTube (1920x1080):** https://youtu.be/f4J_M9iJL5k
+
 **[docs/demo.mp4](docs/demo.mp4)** (54 s). İçinde sürüm bilgisi, K3 a-priori, N grup sayısının katı olmadığında uyarı, r = 7 iken
 n1/n2 dağıtımı, geçersiz girdi (çıkış kodu 2), MCP üzerinden ajan ve diferansiyel test özeti var.
 Video `tools/demo_video.py` ile üretildi: komutlar **gerçekten çalıştırılıyor**, çıktıları terminal görüntüsü olarak çiziliyor ve
