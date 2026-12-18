@@ -7,6 +7,12 @@ Kullanim: python tests/diferansiyel.py [--cmd gpower-clone] [--j 8]
 import json, os, sys, csv, subprocess, time, shutil
 from concurrent.futures import ThreadPoolExecutor
 
+# Windows'ta stdout yonlendirilince (pytest, boru) varsayilan kod sayfasi cp1254 olur ve rapordaki
+# "≤" gibi karakterlerde UnicodeEncodeError verir. Ortamdan bagimsiz olsun diye UTF-8'e sabitle.
+for _akis in (sys.stdout, sys.stderr):
+    if hasattr(_akis, 'reconfigure'):
+        _akis.reconfigure(encoding='utf-8')
+
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INT = {'n1', 'n2', 'n_total', 'df', 'df1', 'df2'}
 N_ALAN = ('n_total', 'n1', 'n2')
